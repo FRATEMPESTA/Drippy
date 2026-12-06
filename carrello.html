@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DRIPPY - Carrello</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+<div class="frame"></div>
+
+<div class="page">
+
+  <header class="topbar">
+    <a href="index.html" class="logo">
+      <img src="img/logo.jpg" alt="DRIPPY">
+    </a>
+    <div class="search">
+      <input type="search" placeholder="Cerca prodotti, marchi...">
+    </div>
+    <div class="top-icons">
+      <a href="login.html">Account</a>
+      <span>Preferiti</span>
+      <a href="carrello.html">Carrello (<b id="cartCount">0</b>)</a>
+    </div>
+  </header>
+
+  <nav class="mainnav">
+    <a href="index.html">Novità</a>
+    <a href="elettronica.html">Elettronica</a>
+    <a href="#">Felpe</a>
+    <a href="#">Giacche</a>
+    <a href="#">Pantaloni</a>
+    <a href="#">Magliette</a>
+    <a href="#">Accessori</a>
+    <a href="#">Offerte</a>
+    <a href="#">Bestseller</a>
+  </nav>
+
+  <section class="section">
+    <a href="index.html" class="cta">← Torna alla home</a>
+    <h2 class="section-title">Carrello</h2>
+
+    <div id="cartEmpty" class="cart-empty" hidden>
+      <p>Il carrello è vuoto.</p>
+      <a href="elettronica.html" class="cta">Vai all'elettronica</a>
+    </div>
+
+    <div class="cart-layout">
+      <div id="cartList" class="cart-list"></div>
+
+      <aside id="cartSummary" class="cart-summary" hidden>
+        <div class="row">
+          <span>Subtotale</span>
+          <span id="subtotal">0,00 €</span>
+        </div>
+        <div class="row">
+          <span>Spedizione</span>
+          <span id="shipping">0,00 €</span>
+        </div>
+        <p id="shippingHint" class="hint"></p>
+        <div class="row total">
+          <span>Totale</span>
+          <span id="total">0,00 €</span>
+        </div>
+        <button class="cta checkout" disabled>Procedi all'acquisto (in arrivo)</button>
+      </aside>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 DRIPPY · Termini · Privacy · Contatti
+  </footer>
+
+</div>
+
+<script src="js/stars.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>

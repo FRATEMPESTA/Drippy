@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DRIPPY - Homepage</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+<div class="frame"></div>
+
+<div class="page">
+
+  <header class="topbar">
+    <a href="index.html" class="logo">
+      <img src="img/logo.jpg" alt="DRIPPY">
+    </a>
+    <div class="search">
+      <input type="search" placeholder="Cerca prodotti, marchi...">
+    </div>
+    <div class="top-icons">
+      <a href="login.html">Account</a>
+      <span>Preferiti</span>
+      <a href="carrello.html">Carrello (<b id="cartCount">0</b>)</a>
+    </div>
+  </header>
+
+  <nav class="mainnav">
+    <a href="index.html">Novità</a>
+    <a href="elettronica.html">Elettronica</a>
+    <a href="#">Felpe</a>
+    <a href="#">Giacche</a>
+    <a href="#">Pantaloni</a>
+    <a href="#">Magliette</a>
+    <a href="#">Accessori</a>
+    <a href="#">Offerte</a>
+    <a href="#">Bestseller</a>
+  </nav>
+
+  <section class="hero">
+    <video class="hero-video" autoplay muted loop playsinline poster="img/hero.jpg">
+      <source src="video/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero-text">
+      <p class="eyebrow">Nuova collezione</p>
+      <h2>Stile urbano,<br>senza compromessi</h2>
+      <p>Capi selezionati per chi cerca qualità e personalità.</p>
+      <a href="#" class="cta">Scopri la collezione</a>
+    </div>
+  </section>
+
+  <section class="infostrip">
+    <div>Spedizione gratuita sopra 79 €</div>
+    <div>Reso gratuito entro 30 giorni</div>
+    <div>Pagamenti sicuri</div>
+    <div>Assistenza 7 giorni su 7</div>
+  </section>
+
+  <section class="section">
+    <div class="promo">
+      <div>
+        <strong>Elettronica</strong>
+        <p>AirPods Pro 2, disponibili ora.</p>
+      </div>
+      <a href="elettronica.html" class="cta">Vai alla categoria</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Offerte attive</h2>
+    <div class="countdown">
+      <div><span id="cd-d">00</span><small>Giorni</small></div>
+      <div><span id="cd-h">00</span><small>Ore</small></div>
+      <div><span id="cd-m">00</span><small>Minuti</small></div>
+      <div><span id="cd-s">00</span><small>Secondi</small></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="promo">
+      <div>
+        <strong>Prodotto in regalo</strong>
+        <p>Per ordini superiori a 100 €, fino a esaurimento scorte.</p>
+      </div>
+      <a href="#" class="cta">Approfitta</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Più venduti</h2>
+    <div class="products">
+
+      <article class="product">
+        <span class="badge">Nuovo</span>
+        <div class="img">Foto prodotto</div>
+        <div class="info">
+          <p class="name">Felpa Classic Navy</p>
+          <p class="price">59,90 €</p>
+          <button class="cta add">Aggiungi al carrello</button>
+        </div>
+      </article>
+
+      <article class="product">
+        <span class="badge">Bestseller</span>
+        <div class="img">Foto prodotto</div>
+        <div class="info">
+          <p class="name">Felpa Zip Grigia</p>
+          <p class="price">69,90 €</p>
+          <button class="cta add">Aggiungi al carrello</button>
+        </div>
+      </article>
+
+      <article class="product">
+        <div class="img">Foto prodotto</div>
+        <div class="info">
+          <p class="name">Hoodie Nero</p>
+          <p class="price">54,90 €</p>
+          <button class="cta add">Aggiungi al carrello</button>
+        </div>
+      </article>
+
+      <article class="product">
+        <div class="img">Foto prodotto</div>
+        <div class="info">
+          <p class="name">Giacca Puffer Nera</p>
+          <p class="price"><s>159,90 €</s> 129,90 €</p>
+          <button class="cta add">Aggiungi al carrello</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section telegram">
+    <p>Iscriviti al canale Telegram per essere il primo a sapere delle nuove uscite.</p>
+    <a href="#" class="cta">Unisciti su Telegram</a>
+  </section>
+
+  <footer>
+    © 2026 DRIPPY · Termini · Privacy · Contatti
+  </footer>
+
+</div>
+
+<script src="js/stars.js"></script>
+<script src="js/home.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>
