@@ -1,0 +1,224 @@
+[hidden] { display: none !important; }
+
+/* ---- Stato vuoto ---- */
+.cart-empty {
+  padding: 30px;
+  text-align: center;
+  color: #9a9a9a;
+  border: 1px solid #2d1b3f;
+  border-radius: 8px;
+  background: #151515;
+}
+
+.cart-empty p {
+  margin: 0 0 16px;
+}
+
+/* ---- Layout: lista a sinistra, riepilogo a destra ---- */
+.cart-layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 20px;
+  align-items: start;
+}
+
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ---- Riga prodotto ---- */
+.cart-item {
+  display: grid;
+  grid-template-columns: 90px 1fr auto auto;
+  gap: 16px;
+  align-items: center;
+  padding: 14px;
+  background: #151515;
+  border: 1px solid #222;
+  border-radius: 8px;
+}
+
+/* Dimensione fissa della miniatura: non può più crescere */
+.cart-item img,
+.cart-thumb {
+  width: 90px;
+  height: 90px;
+  max-width: 90px;
+  max-height: 90px;
+  object-fit: contain;
+  display: block;
+  padding: 6px;
+  border-radius: 6px;
+  background: #1b1b1b;
+  border: 1px solid #2a2a2a;
+}
+
+.cart-thumb--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: #555;
+}
+
+.cart-name {
+  margin: 0 0 6px;
+  font-size: 15px;
+  color: #e6e6e6;
+}
+
+.cart-unit {
+  margin: 0;
+  font-size: 13px;
+  color: #8a8a8a;
+}
+
+/* ---- Quantità ---- */
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  background: #1b1b1b;
+}
+
+.qty button {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: #e6e6e6;
+  font: inherit;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.qty button:hover {
+  background: #5b2b8c;
+  color: #f0e6ff;
+}
+
+.qty span {
+  min-width: 28px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #e6e6e6;
+}
+
+/* ---- Prezzo riga e rimozione ---- */
+.cart-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.cart-line {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #a56fe6;
+  white-space: nowrap;
+}
+
+.remove {
+  padding: 0;
+  border: none;
+  background: none;
+  color: #6e6e6e;
+  font: inherit;
+  font-size: 12px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.remove:hover {
+  color: #f07373;
+}
+
+/* ---- Riepilogo ---- */
+.cart-summary {
+  position: sticky;
+  top: 90px;
+  padding: 22px;
+  background: #151515;
+  border: 1px solid #2d1b3f;
+  border-radius: 8px;
+}
+
+.cart-summary .row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #bbb;
+}
+
+.cart-summary .hint {
+  margin: 0 0 8px;
+  font-size: 12px;
+  color: #8a8a8a;
+}
+
+.cart-summary .total {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #2d1b3f;
+  font-size: 17px;
+  font-weight: 700;
+  color: #f0e6ff;
+}
+
+.checkout {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.checkout:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.checkout:disabled:hover {
+  background: #5b2b8c;
+}
+
+/* ---- Schermi piccoli ---- */
+@media (max-width: 800px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 500px) {
+  .cart-item {
+    grid-template-columns: 70px 1fr;
+  }
+
+  .cart-item img,
+  .cart-thumb {
+    width: 70px;
+    height: 70px;
+    max-width: 70px;
+    max-height: 70px;
+  }
+
+  .qty,
+  .cart-side {
+    grid-column: 2;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
