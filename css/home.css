@@ -17,6 +17,10 @@ html, body {
   padding: 0 20px 40px;
 }
 
+img {
+  max-width: 100%;
+}
+
 /* ---------- Header ---------- */
 .topbar {
   position: sticky;
@@ -32,16 +36,12 @@ html, body {
 }
 
 .logo {
-  display: flex;
-  align-items: center;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: #a56fe6;
   text-decoration: none;
   flex-shrink: 0;
-}
-
-.logo img {
-  height: 40px;
-  width: auto;
-  display: block;
 }
 
 .search {
@@ -211,6 +211,50 @@ html, body {
   background: #2d1b3f;
 }
 
+/* ---------- Categorie con immagine ---------- */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.cat {
+  position: relative;
+  display: block;
+  height: 200px;
+  overflow: hidden;
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  background: #151515;
+  text-decoration: none;
+  transition: border-color 0.15s;
+}
+
+.cat:hover { border-color: #5b2b8c; }
+
+.cat img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 16px 16px 44px;
+  box-sizing: border-box;
+}
+
+.cat span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 12px 8px;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #e6e6e6;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+}
+
 /* ---------- Countdown ---------- */
 .countdown {
   display: flex;
@@ -282,6 +326,15 @@ html, body {
   background: linear-gradient(160deg, #2a2a2a, #161616);
   color: #555;
   font-size: 12px;
+  overflow: hidden;
+}
+
+.product .img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 12px;
+  box-sizing: border-box;
 }
 
 .badge {
@@ -295,6 +348,7 @@ html, body {
   font-size: 10px;
   letter-spacing: 1px;
   text-transform: uppercase;
+  z-index: 1;
 }
 
 .product .info { padding: 12px; }
@@ -365,24 +419,18 @@ footer {
     padding: 0 14px 30px;
   }
 
-  /* Header: logo e icone sulla prima riga, ricerca sotto a tutta larghezza */
   .topbar {
     flex-wrap: wrap;
     gap: 10px 14px;
     padding: 10px 0;
   }
 
-  .topbar .logo {
-    flex: 1 1 auto;
-    min-width: 0;
+  .logo {
+    font-size: 18px;
+    letter-spacing: 3px;
   }
 
-  .logo img {
-    height: 34px;
-  }
-
-  .topbar .top-icons {
-    flex: 0 0 auto;
+  .top-icons {
     margin-left: auto;
     gap: 12px;
     font-size: 12px;
@@ -393,18 +441,15 @@ footer {
     flex: 0 0 100%;
     width: 100%;
     max-width: 100%;
-    min-width: 0;
     margin: 0;
   }
 
   .topbar .search input {
     width: 100%;
     box-sizing: border-box;
-    min-width: 0;
-    font-size: 16px; /* evita lo zoom automatico su iPhone */
+    font-size: 16px;
   }
 
-  /* Menu: una riga scorrevole orizzontalmente */
   .mainnav {
     flex-wrap: nowrap;
     justify-content: flex-start;
@@ -421,7 +466,6 @@ footer {
     display: none;
   }
 
-  /* Banner */
   .hero {
     margin-top: 14px;
     min-height: 240px;
@@ -442,9 +486,7 @@ footer {
     letter-spacing: 2px;
   }
 
-  /* Strip servizi: due colonne */
   .infostrip {
-    grid-template-columns: repeat(2, 1fr);
     gap: 8px;
     margin: 14px 0;
   }
@@ -454,7 +496,6 @@ footer {
     font-size: 11px;
   }
 
-  /* Titoli di sezione */
   .section {
     margin-top: 28px;
   }
@@ -466,7 +507,23 @@ footer {
     margin-bottom: 14px;
   }
 
-  /* Countdown: quattro blocchi su una riga */
+  .categories {
+    gap: 8px;
+  }
+
+  .cat {
+    height: 150px;
+  }
+
+  .cat img {
+    padding: 10px 10px 36px;
+  }
+
+  .cat span {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
   .countdown {
     gap: 10px;
   }
@@ -485,7 +542,6 @@ footer {
     letter-spacing: 1px;
   }
 
-  /* Promo: impilata, pulsante a tutta larghezza */
   .promo {
     flex-direction: column;
     align-items: stretch;
@@ -500,7 +556,6 @@ footer {
     font-size: 16px;
   }
 
-  /* Prodotti: due colonne strette */
   .products {
     gap: 10px;
   }
@@ -525,7 +580,6 @@ footer {
     left: 8px;
   }
 
-  /* Telegram */
   .telegram {
     padding: 22px 16px;
   }
@@ -548,7 +602,7 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .topbar .top-icons span {
+  .top-icons span {
     display: none;
   }
 }
